@@ -38,7 +38,7 @@ function Projects() {
   return (
     <section
       id="projects"
-      className="w-full bg-[#0b0f1a] text-white py-20"
+      className="w-full bg-[#0b0f1a] text-white py-14 md:py-20"
     >
       <div className="container">
 
@@ -62,7 +62,7 @@ function Projects() {
             href="https://github.com/alfaz723320-stack"
             target="_blank"
             rel="noreferrer"
-            className="w-full md:w-auto text-center bg-[#192235] hover:bg-[#26334b] px-4 py-3 rounded-lg text-[11px] transition"
+            className="hidden md:inline-block bg-[#192235] hover:bg-[#26334b] px-4 py-3 rounded-lg text-[11px] transition"
           >
             View all on GitHub →
           </a>
@@ -132,6 +132,15 @@ function Projects() {
           ))}
 
         </div>
+
+        <a
+          href="https://github.com/alfaz723320-stack"
+          target="_blank"
+          rel="noreferrer"
+          className="mt-5 block md:hidden w-full text-center bg-[#192235] hover:bg-[#26334b] px-4 py-3 rounded-lg text-[11px] transition"
+        >
+          View all on GitHub →
+        </a>
       </div>
     </section>
   )

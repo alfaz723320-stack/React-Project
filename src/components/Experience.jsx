@@ -27,7 +27,7 @@ function Experience() {
   return (
     <section
       id="experience"
-      className="w-full bg-[#0b0f1a] text-white py-20"
+      className="w-full bg-[#0b0f1a] text-white py-14 md:py-20"
     >
       <div className="container">
 
@@ -43,13 +43,14 @@ function Experience() {
         </div>
 
         {/* Experience List */}
-        <div className="divide-y divide-gray-800">
+        <div className="border-l border-gray-800 ml-1.5 md:ml-0 md:border-l-0 md:divide-y md:divide-gray-800">
 
           {experiences.map((item, index) => (
             <div
               key={index}
-              className="grid grid-cols-1 md:grid-cols-[160px_1fr] gap-4 md:gap-6 py-7"
+              className="relative pl-5 md:pl-0 grid grid-cols-1 md:grid-cols-[160px_1fr] gap-2 md:gap-6 py-4 md:py-7"
             >
+              <span className="md:hidden absolute -left-[4.5px] top-5 w-2 h-2 rounded-full bg-green-400"></span>
 
               {/* Date */}
               <div>

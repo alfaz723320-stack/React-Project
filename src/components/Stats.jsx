@@ -10,7 +10,7 @@ function Stats() {
   return (
     <section className="w-full bg-[#0b0f1a] py-4 border-0">
       <div className="container">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
 
           {stats.map((item, index) => (
             <div

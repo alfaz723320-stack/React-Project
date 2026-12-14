@@ -1,5 +1,8 @@
+import { useState } from 'react'
 
 function Testimonials() {
+  const [activeIndex, setActiveIndex] = useState(0)
+
   const reviews = [
     {
       review:
@@ -27,7 +30,7 @@ function Testimonials() {
   return (
     <section
       id="testimonials"
-      className="w-full bg-[#0b0f1a] text-white py-20"
+      className="w-full bg-[#0b0f1a] text-white py-14 md:py-20"
     >
       <div className="container">
 
@@ -48,7 +51,7 @@ function Testimonials() {
           {reviews.map((item, index) => (
             <div
               key={index}
-              className="bg-[#121a2a] rounded-xl p-5"
+              className={`bg-[#121a2a] rounded-xl p-5 ${index === activeIndex ? 'block' : 'hidden md:block'}`}
             >
 
               {/* Stars */}
@@ -83,6 +86,21 @@ function Testimonials() {
             </div>
           ))}
 
+        </div>
+
+        {/* Mobile Carousel Dots */}
+        <div className="flex md:hidden items-center gap-1.5 mt-4">
+          {reviews.map((_, index) => (
+            <button
+              key={index}
+              type="button"
+              onClick={() => setActiveIndex(index)}
+              aria-label={`Show testimonial ${index + 1}`}
+              className={`h-1.5 rounded-full transition-all ${
+                index === activeIndex ? 'w-5 bg-green-400' : 'w-1.5 bg-gray-700'
+              }`}
+            />
+          ))}
         </div>
       </div>
     </section>

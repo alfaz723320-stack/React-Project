@@ -7,12 +7,12 @@ function Hero() {
     >
       <div className="absolute bottom-0 left-0 w-96 h-40 bg-green-500/10 blur-[100px]"></div>
 
-      <div className="container relative py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div className="container relative py-10 md:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
 
           {/* Left Content */}
           <div>
-            <p className="text-green-400 text-[10px] mb-7">
+            <p className="text-green-400 text-[10px] mb-5 md:mb-7">
               ● Available for freelance & full-time roles
             </p>
 
@@ -31,17 +31,17 @@ function Hero() {
               and cloud deployment.
             </p>
 
-            <div className="flex flex-col md:flex-row gap-3 mt-6">
+            <div className="flex flex-col sm:flex-row gap-3 mt-6">
               <a
                 href="#projects"
-                className="w-full md:w-auto text-center bg-green-500 hover:bg-green-400 text-black px-5 py-2.5 rounded-lg text-[11px] font-semibold transition"
+                className="w-full sm:w-auto text-center bg-green-500 hover:bg-green-400 text-black px-5 py-3 sm:py-2.5 rounded-lg text-[11px] font-semibold transition"
               >
                 View My Work →
               </a>
 
               <a
                 href="#contact"
-                className="w-full md:w-auto text-center bg-[#192235] hover:bg-[#26334b] px-5 py-2.5 rounded-lg text-[11px] font-semibold transition"
+                className="w-full sm:w-auto text-center bg-[#192235] hover:bg-[#26334b] px-5 py-3 sm:py-2.5 rounded-lg text-[11px] font-semibold transition"
               >
                 Let's Talk
               </a>
@@ -138,7 +138,7 @@ function Hero() {
               </div>
             </div>
 
-            <div className="flex flex-wrap justify-end gap-2 mt-3">
+            <div className="hidden md:flex justify-end gap-2 mt-3">
               <div className="bg-[#192235] border border-gray-800 px-3 py-2 rounded-lg text-[10px]">
                 ⚡ 99 Lighthouse
               </div>

@@ -3,12 +3,12 @@ function Contact() {
   return (
     <section
       id="contact"
-      className="w-full bg-[#0b0f1a] text-white py-20"
+      className="w-full bg-[#0b0f1a] text-white py-14 md:py-20"
     >
       <div className="container">
 
         <div className="bg-gradient-to-br from-[#111e2b] to-[#063b2b] rounded-2xl p-6 md:p-10">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 items-center">
 
             {/* Left Content */}
             <div>
@@ -28,7 +28,7 @@ function Contact() {
                 and let's connect.
               </p>
 
-              <div className="mt-6 space-y-4">
+              <div className="hidden md:block mt-6 space-y-4">
 
                 <div className="flex items-center gap-3">
                   <span className="bg-[#09291f] text-green-400 p-2 rounded-lg">
@@ -127,6 +127,29 @@ function Contact() {
 
             </form>
 
+          </div>
+
+          <div className="md:hidden mt-6 space-y-3">
+            <div className="flex items-center gap-3">
+              <span className="bg-[#09291f] text-green-400 p-2 rounded-lg">
+                ✉
+              </span>
+              <a
+                href="mailto:alfaz723320@gmail.com"
+                className="text-xs hover:text-green-400"
+              >
+                alfaz723320@gmail.com
+              </a>
+            </div>
+
+            <div className="flex items-center gap-3">
+              <span className="bg-[#09291f] text-green-400 p-2 rounded-lg">
+                ⌖
+              </span>
+              <p className="text-xs">
+                Dhaka, Bangladesh
+              </p>
+            </div>
           </div>
         </div>
       </div>

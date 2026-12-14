@@ -2,9 +2,9 @@
 function Footer() {
   return (
     <footer className="w-full bg-[#0b0f1a] text-white border-t border-gray-800">
-      <div className="container py-5">
+      <div className="container py-7 md:py-5">
 
-        <div className="flex flex-col md:flex-row items-center justify-between gap-5">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-5">
 
           {/* Logo */}
           <a href="#home" className="text-sm font-semibold">

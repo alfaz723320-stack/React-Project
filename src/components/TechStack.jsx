@@ -26,7 +26,7 @@ function TechStack() {
   return (
     <section
       id="skills"
-      className="w-full bg-[#0b0f1a] text-white py-20"
+      className="w-full bg-[#0b0f1a] text-white py-14 md:py-20"
     >
       <div className="container">
 
